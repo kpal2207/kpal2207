@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Kanika Pal</h1>
 <h3 align="center">Blending creativity and code to solve real-world problems.</h3>
 
-- 🌱 I’m currently learning **JavaScript**
+- 🌱 I’m currently learning **Front-End Development**
 
 - 📫 How to reach me **palkanika22@gmail.com**
 
