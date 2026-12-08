@@ -1,17 +1,16 @@
-<h1 align="center">Hi 👋, I'm Kanika Pal</h1>
-<h3 align="center">Blending creativity and code to solve real-world problems.</h3>
+# Hi 👋, I’m Kanika Pal
 
-- 🌱 I’m currently learning **Front-End Development**
+I study Information and Communication Technology at Dhirubhai Ambani University (B.Tech, Class of 2028). I build backend APIs and AI tools in Python and JavaScript. Lately, I’ve been working on ways to check the tests a language model writes, from validating their syntax to running them against Python code.
 
-- 📫 How to reach me **palkanika22@gmail.com**
+## Selected projects
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/http://linkedin.com/in/kanika-pal-07198023" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="http://linkedin.com/in/kanika-pal-07198023" height="30" width="40" /></a>
-<a href="https://instagram.com/kanikapal06" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="kanikapal06" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/kanika2206" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="kanika2206" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/kpal2207" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="kpal2207" height="30" width="40" /></a>
-</p>
+- [AI-Powered Test Case Generator](https://github.com/kpal2207/AI-Powered-Test-Case-Generator) turns requirements and Python code into pytest suites. I used LangGraph to generate and validate tests, Docker to run them in isolation, and a benchmark to track validity, execution outcomes, and generation time.
+- [ConvoySync](https://github.com/kpal2207/Smart-Group-Trip-Coordination-Platform) helps groups coordinate a trip on a shared map. I worked on the GPS telemetry API and tested privacy and trip-state rules, including hiding a member’s coordinates in Ghost Mode and rejecting location updates after a trip ends.
+- [AI-Powered KYC Fraud Detection](https://github.com/kpal2207/ai-kyc-fraud-detection) combines rule-based checks with Gemini to flag suspicious documents and explain each risk score. I used LlamaIndex and vector search so reviewers can ask questions about uploaded documents.
+- [OrderAhead](https://github.com/kpal2207/OrderAhead) manages canteen menus, inventory, and orders. I designed the MySQL schema, used foreign keys to keep records consistent, and tested the Express APIs with Postman.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> </p>
+## Beyond projects
+
+I’ve solved **550+ algorithmic problems** across [LeetCode](https://www.leetcode.com/kpal2207), [Codeforces](https://codeforces.com/profile/kanika2206), and CodeChef. On campus, I helped organize Winter of Code and co-organized Face-Off, a one-on-one coding competition. [Coding profile](https://codolio.com/profile/kpal22)
+
+[LinkedIn](https://www.linkedin.com/in/kanika-pal-071980234) · [Instagram](https://instagram.com/kanikapal06) · [Email](mailto:palkanika22@gmail.com)
